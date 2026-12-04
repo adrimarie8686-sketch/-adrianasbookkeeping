@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adriana's Bookkeeping & Accounting Services | Bakersfield & Virtual Nationwide</title>
+  <meta name="description" content="Professional numbers. Personal service. Adriana's Bookkeeping & Accounting Services provides cloud-based bookkeeping, full-cycle payroll, QuickBooks setup, and historical cleanups in Bakersfield, CA and nationwide." />
+
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-ivory: #fcf9f6;
+      --bg-cream: #f7efe9;
+      --card-white: #ffffff;
+      --blush-light: #f6e2e4;
+      --blush-medium: #e3b2b8;
+      --rose-primary: #b86b77;
+      --rose-deep: #964e5a;
+      --gold-warm: #c59b5f;
+      --gold-light: #e6d2b5;
+      --text-cocoa: #4a3531;
+      --text-muted: #755b56;
+      --shadow-soft: 0 12px 32px rgba(150, 78, 90, 0.08);
+      --shadow-hover: 0 18px 40px rgba(150, 78, 90, 0.14);
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-pill: 50px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; scroll-behavior: smooth; }
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: var(--bg-ivory); color: var(--text-cocoa); line-height: 1.65; overflow-x: hidden; }
+    .script-main { font-family: 'Alex Brush', cursive; font-weight: 400; color: var(--rose-primary); line-height: 1.05; }
+    .script-accent { font-family: 'Great Vibes', cursive; font-weight: 400; color: var(--rose-deep); line-height: 1.2; }
+    .serif-heading { font-family: 'Cormorant Garamond', serif; font-weight: 700; letter-spacing: 0.04em; color: var(--text-cocoa); }
+    .eyebrow-tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold-warm); margin-bottom: 0.6rem; }
+    .gold-divider { height: 1px; width: 90px; background: linear-gradient(90deg, transparent, var(--gold-warm), transparent); margin: 1rem auto; }
+
+    .top-bar { background: linear-gradient(90deg, var(--rose-deep), var(--rose-primary)); color: #ffffff; text-align: center; padding: 0.55rem 1rem; font-size: 0.85rem; font-weight: 500; letter-spacing: 0.03em; }
+    .top-bar a { color: #ffffff; text-decoration: underline; font-weight: 600; margin-left: 6px; }
+
+    header { background: rgba(252, 249, 246, 0.95); backdrop-filter: blur(10px); border-bottom: 1px solid var(--gold-light); position: sticky; top: 0; z-index: 1000; }
+    .nav-container { max-width: 1200px; margin: 0 auto; padding: 0.85rem 1.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .brand-lockup { display: flex; align-items: center; gap: 0.85rem; text-decoration: none; }
+    .monogram-circle { width: 48px; height: 48px; border-radius: 50%; border: 1.5px solid var(--gold-warm); background: linear-gradient(135deg, #ffffff, var(--blush-light)); display: flex; align-items: center; justify-content: center; font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; font-style: italic; font-weight: 700; color: var(--gold-warm); box-shadow: 0 4px 12px rgba(197, 155, 95, 0.18); flex-shrink: 0; }
+    .brand-text-wrap { display: flex; flex-direction: column; }
+    .brand-name-script { font-family: 'Alex Brush', cursive; font-size: 2.15rem; color: var(--rose-primary); line-height: 0.9; }
+    .brand-sub { font-family: 'Cormorant Garamond', serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-cocoa); }
+
+    nav ul { display: flex; list-style: none; gap: 1.4rem; align-items: center; }
+    nav a { text-decoration: none; color: var(--text-cocoa); font-size: 0.9rem; font-weight: 600; transition: color 0.2s ease; }
+    nav a:hover { color: var(--rose-primary); }
+
+    .btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; background: linear-gradient(135deg, var(--rose-primary), var(--rose-deep)); color: #ffffff !important; padding: 0.85rem 1.75rem; border-radius: var(--radius-pill); font-weight: 600; font-size: 0.95rem; text-decoration: none; border: 1px solid rgba(255, 255, 255, 0.25); box-shadow: 0 8px 20px rgba(184, 107, 119, 0.28); transition: transform 0.2s ease, box-shadow 0.2s ease; cursor: pointer; }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 26px rgba(184, 107, 119, 0.38); }
+    .btn-primary:disabled { opacity: 0.7; cursor: not-allowed; }
+    .btn-outline { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; background: #ffffff; color: var(--rose-deep); padding: 0.85rem 1.75rem; border-radius: var(--radius-pill); font-weight: 600; font-size: 0.95rem; text-decoration: none; border: 1.5px solid var(--gold-warm); transition: all 0.2s ease; cursor: pointer; }
+    .btn-outline:hover { background: var(--blush-light); transform: translateY(-2px); }
+
+    .hero { background: radial-gradient(circle at top left, var(--blush-light) 0%, var(--bg-ivory) 55%, var(--bg-cream) 100%); padding: 4.5rem 1.5rem 5rem; border-bottom: 1px solid var(--gold-light); }
+    .hero-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 3.5rem; align-items: center; }
+    .hero-badge { display: inline-flex; align-items: center; gap: 0.5rem; background: #ffffff; border: 1px solid var(--gold-light); padding: 0.45rem 1rem; border-radius: var(--radius-pill); font-size: 0.82rem; font-weight: 600; color: var(--rose-deep); margin-bottom: 1.25rem; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03); }
+    .hero h1.script-main { font-size: clamp(3.3rem, 5.5vw, 4.8rem); margin-bottom: 0.4rem; }
+    .hero-subtitle { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.35rem, 2.3vw, 1.75rem); font-weight: 600; color: var(--text-cocoa); margin-bottom: 1rem; }
+    .hero p { font-size: 1.05rem; color: var(--text-muted); max-width: 580px; margin-bottom: 1.85rem; }
+    .hero-pillars { display: flex; flex-wrap: wrap; gap: 1.25rem; margin-bottom: 2rem; font-size: 0.85rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold-warm); }
+    .hero-cta-group { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 2rem; }
+    .hero-trust-strip { display: flex; flex-wrap: wrap; gap: 1.25rem; padding-top: 1.25rem; border-top: 1px solid var(--gold-light); font-size: 0.88rem; color: var(--text-cocoa); font-weight: 600; }
+    .hero-trust-item { display: flex; align-items: center; gap: 0.45rem; }
+    .hero-trust-item span { color: var(--gold-warm); font-weight: 700; }
+
+    .hero-visual-stack { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .workspace-card { background: #ffffff; padding: 0.65rem; border-radius: var(--radius-lg); border: 1px solid var(--gold-light); box-shadow: var(--shadow-soft); overflow: hidden; }
+    .workspace-card.main-photo { grid-column: span 2; }
+    .workspace-card img { width: 100%; height: 240px; object-fit: cover; border-radius: 14px; display: block; }
+    .workspace-card.sub-photo img { height: 155px; }
+    .floating-caption { background: linear-gradient(135deg, #ffffff, var(--blush-light)); border: 1px solid var(--gold-warm); border-radius: var(--radius-md); padding: 0.85rem 1.15rem; text-align: center; grid-column: span 2; box-shadow: var(--shadow-soft); }
+    .floating-caption .script-accent { font-size: 1.75rem; display: block; }
+    .floating-caption p { font-size: 0.85rem; color: var(--text-muted); margin: 0; }
+
+    section { padding: 5rem 1.5rem; }
+    .container { max-width: 1200px; margin: 0 auto; }
+    .section-header { text-align: center; max-width: 740px; margin: 0 auto 3.5rem; }
+    .section-header h2.script-main { font-size: clamp(2.8rem, 4.5vw, 3.8rem); }
+    .section-header h3.serif-heading { font-size: 1.35rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--rose-deep); margin-top: -0.25rem; }
+    .section-header p { color: var(--text-muted); margin-top: 0.75rem; font-size: 1rem; }
+
+    .pillars-section { background: #ffffff; padding: 3.5rem 1.5rem; border-bottom: 1px solid var(--gold-light); }
+    .pillars-grid { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+    .pillar-box { background: var(--bg-ivory); border: 1px solid var(--gold-light); border-radius: var(--radius-md); padding: 1.75rem 1.25rem; text-align: center; transition: transform 0.25s ease, box-shadow 0.25s ease; }
+    .pillar-box:hover { transform: translateY(-4px); box-shadow: var(--shadow-soft); }
+    .pillar-icon { width: 54px; height: 54px; margin: 0 auto 1rem; border-radius: 50%; background: var(--blush-light); border: 1px solid var(--gold-warm); display: flex; align-items: center; justify-content: center; color: var(--rose-deep); }
+    .pillar-box h4 { font-family: 'Cormorant Garamond', serif; font-size: 1.25rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--rose-deep); margin-bottom: 0.4rem; }
+    .pillar-box p { font-size: 0.9rem; color: var(--text-muted); }
+
+    .services-section { background: linear-gradient(180deg, var(--bg-ivory) 0%, var(--bg-cream) 100%); }
+    .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.75rem; }
+    .service-card { background: #ffffff; border: 1px solid var(--gold-light); border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-soft); display: flex; flex-direction: column; transition: transform 0.25s ease, box-shadow 0.25s ease; }
+<body>
+
+  <div class="top-bar">
+    Serving Bakersfield, CA &amp; Small Businesses Nationwide Virtually —
+    <a href="https://calendly.com/booksbyadriana/free-15-minute-bookkeeping-consultation" target="_blank" rel="noopener">Book Your Free 15-Minute Consultation</a>
+  </div>
+
+  <header>
+    <div class="nav-container">
+      <a href="#top" class="brand-lockup">
+        <div class="monogram-circle">AB</div>
+        <div class="brand-text-wrap">
+          <span class="brand-name-script">Adriana's</span>
+          <span class="brand-sub">Bookkeeping &amp; Accounting Services</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#packages">Packages</a></li>
+          <li><a href="#why-adriana">Why Choose Us</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="intake.html">Client Intake</a></li>
+          <li><a href="#consultation" class="btn-primary">Free Consultation</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section id="top" class="hero">
+    <div class="hero-grid">
+      <div>
+        <div class="hero-badge">✦ Certified QuickBooks Specialist &amp; Trained Payroll Professional</div>
+        <h1 class="script-main">Let's Take the Stress Out of Bookkeeping</h1>
+        <div class="hero-subtitle">Professional numbers. Personal service.</div>
+        <div class="hero-pillars">
+          <span>Accurate</span> • <span>Reliable</span> • <span>Tax-Ready</span>
+        </div>
+        <p>
+          Don't let disorganized finances hold your business back. I provide personalized, cloud-based bookkeeping, full-cycle payroll processing, and historical cleanups so you can stay organized, reduce stress, and focus on growing your business.
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="https://calendly.com/booksbyadriana/free-15-minute-bookkeeping-consultation" target="_blank" rel="noopener" class="btn-primary">
+            Schedule Free Consultation
+          </a>
+          <a href="#consultation" class="btn-outline">
+            Request Custom Quote →
+          </a>
+        </div>
+
+        <div class="hero-trust-strip">
+          <div class="hero-trust-item"><span>✓</span> QuickBooks Online Setup &amp; Cleanup</div>
+          <div class="hero-trust-item"><span>✓</span> Full-Cycle Payroll Support</div>
+          <div class="hero-trust-item"><span>✓</span> Bakersfield &amp; Virtual Nationwide</div>
+        </div>
+      </div>
+
+      <div class="hero-visual-stack">
+        <div class="workspace-card main-photo">
+          <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=900&q=80" alt="Clean bookkeeping workspace with calculator, financial ledger reports, and gold pen" />
+        </div>
+        <div class="workspace-card sub-photo">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80" alt="Laptop displaying organized financial charts and cloud accounting dashboard" />
+        </div>
+        <div class="workspace-card sub-photo">
+          <img src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&w=600&q=80" alt="Neat desk organizer, notebook, and accounting records" />
+        </div>
+        <div class="floating-caption">
+          <span class="script-accent">Your numbers, beautifully organized.</span>
+          <p>Dedicated 1-on-1 financial support tailored to your business goals.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="pillars-section">
+    <div class="pillars-grid">
+      <div class="pillar-box">
+        <div class="pillar-icon">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
+        </div>
+        <h4>Organize</h4>
+        <p>Clean categorization of daily income, receipts, and business expenses.</p>
+      </div>
+      <div class="pillar-box">
+        <div class="pillar-icon">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="10" x2="16" y2="10"/><line x1="8" y1="14" x2="12" y2="14"/></svg>
+        </div>
+        <h4>Reconcile</h4>
+        <p>Monthly balancing of bank and credit card statements for flawless accuracy.</p>
+      </div>
+      <div class="pillar-box">
+        <div class="pillar-icon">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 3v18"/><path d="M5 8h14"/><path d="M5 16h14"/></svg>
+        </div>
+        <h4>Balance</h4>
+        <p>Cross-footed ledgers, trial balances, and clear monthly financial reports.</p>
+      </div>
+      <div class="pillar-box">
+        <div class="pillar-icon">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+        </div>
+        <h4>Grow</h4>
+        <p>Tax-ready financials that give you clarity and confidence to scale.</p>
+      </div>
+    </div>
+  </div>
+
+  <section id="services" class="services-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow-tag">Comprehensive Financial Support</span>
+        <h2 class="script-main">Our Services</h2>
+        <h3 class="serif-heading">Bookkeeping, Payroll &amp; Accounting Solutions</h3>
+        <div class="gold-divider"></div>
+        <p>
+          Whether you need reliable monthly bookkeeping, accurate payroll administration, or a complete historical QuickBooks cleanup, every service is handled with precision.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-card-header">
+            <div class="service-num">01</div>
+            <h4>Payroll &amp; Employee Records</h4>
+          </div>
+          <ul class="service-list">
+            <li>Full-Cycle Payroll Processing &amp; Direct Deposit Setup</li>
+            <li>Employee Onboarding Paperwork &amp; Earnings Records</li>
+            <li>Timekeeping, Hours Worked &amp; Overtime Calculations</li>
+            <li>Gross &amp; Net Pay Calculations</li>
+            <li>FICA, Social Security &amp; Federal Withholdings</li>
+            <li>Payroll Registers, Quarterly &amp; Annual Summaries</li>
+          </ul>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card-header">
+            <div class="service-num">02</div>
+            <h4>Daily Bookkeeping &amp; Transactions</h4>
+          </div>
+          <ul class="service-list">
+            <li>Daily Transaction Recording &amp; Categorization</li>
+            <li>Cash Receipts &amp; Cash Payments Journal Maintenance</li>
+            <li>Sales Journal &amp; Customer Transaction Recording</li>
+            <li>Transaction Verification &amp; Error Identification</li>
+            <li>Overcharge &amp; Undercharge Corrections</li>
+            <li>Monthly Budget vs. Actual Transaction Tracking</li>
+          </ul>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card-header">
+            <div class="service-num">03</div>
+            <h4>Accounts Receivable &amp; Payable</h4>
+          </div>
+          <ul class="service-list">
+            <li>Customer Invoicing &amp; Outstanding Balance Tracking</li>
+            <li>Customer Account &amp; Payment Recording</li>
+            <li>Vendor Invoice Recording &amp; Bill Pay Management</li>
+            <li>Vendor Payment Terms &amp; Due Date Tracking</li>
+            <li>Accounts Payable Schedule Maintenance</li>
+            <li>Monthly Accounts Payable Reconciliation</li>
+          </ul>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card-header">
+            <div class="service-num">04</div>
+            <h4>Purchasing, Inventory &amp; Vendor Records</h4>
+          </div>
+          <ul class="service-list">
+            <li>Purchases Journal &amp; AP Ledger Maintenance</li>
+            <li>Purchase Requisitions &amp; Open Order Tracking</li>
+            <li>Inventory Balance &amp; Replenishment Tracking</li>
+            <li>Receiving &amp; Quantity Verification</li>
+            <li>Delivery &amp; Order Discrepancy Documentation</li>
+            <li>Vendor Price Quotations &amp; Record Organization</li>
+          </ul>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card-header">
+            <div class="service-num">05</div>
+            <h4>Ledgers &amp; Financial Records</h4>
+          </div>
+          <ul class="service-list">
+            <li>General Ledger Maintenance &amp; Balancing</li>
+            <li>Trial Balance Preparation &amp; Verification</li>
+            <li>Capital Account Tracking</li>
+            <li>Monthly Bank &amp; Credit Card Reconciliations</li>
+            <li>Cross-Footing &amp; Financial Record Accuracy Checks</li>
+            <li>Digital Financial Record Organization &amp; Filing</li>
+          </ul>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card-header">
+            <div class="service-num">06</div>
+            <h4>QuickBooks &amp; Financial Reporting</h4>
+          </div>
+          <ul class="service-list">
+            <li>QuickBooks Online Setup &amp; Optimization</li>
+            <li>Customized Chart of Accounts Organization</li>
+            <li>Monthly Balance Sheet &amp; Profit &amp; Loss (P&amp;L) Reports</li>
+            <li>Historical Bookkeeping Cleanups &amp; Catch-Up</li>
+            <li>1099 &amp; Independent Contractor Tracking</li>
+            <li>Year-End Tax-Ready Financial Packages</li>
+
+    
